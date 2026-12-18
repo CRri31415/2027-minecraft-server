@@ -6,7 +6,7 @@
       "item": "create:andesite_alloy"
     },
     "E": {
-      "tag": "c:ender_pearls"
+      "item": "powergrid:copper_coil"
     },
     "R": {
       "item": "powergrid:integrated_circuit"
@@ -21,7 +21,7 @@
     "#E#"
   ],
   "result": {
-    "count": 1,
+    "count": 2,
     "id": "computercraft:wireless_modem_normal"
   }
 }

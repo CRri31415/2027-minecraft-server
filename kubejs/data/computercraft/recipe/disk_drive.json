@@ -3,19 +3,22 @@
   "category": "redstone",
   "key": {
     "#": {
-      "item": "create:andesite_alloy"
-    },
-    "R": {
-      "tag": "c:dusts/redstone"
+      "tag": "c:plates/iron"
     },
     "C": {
       "item": "powergrid:integrated_circuit"
+    },
+    "M": {
+      "item": "powergrid:magnet"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
     }
   },
   "pattern": [
     "###",
-    "#C#",
-    "#R#"
+    "PCP",
+    "#M#"
   ],
   "result": {
     "count": 1,

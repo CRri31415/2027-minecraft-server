@@ -3,10 +3,10 @@
   "category": "redstone",
   "key": {
     "#": {
-      "item": "create:brass_ingot"
+      "item": "create:brass_sheet"
     },
     "E": {
-      "item": "minecraft:ender_eye"
+      "item": "create:electron_tube"
     },
     "R": {
       "item": "powergrid:electrical_gizmo"
@@ -21,7 +21,7 @@
     "#E#"
   ],
   "result": {
-    "count": 1,
+    "count": 2,
     "id": "computercraft:wireless_modem_advanced"
   }
 }

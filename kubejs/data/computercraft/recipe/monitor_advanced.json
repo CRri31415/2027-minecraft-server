@@ -3,22 +3,19 @@
   "category": "redstone",
   "key": {
     "#": {
-      "item": "create:brass_ingot"
+      "item": "create:brass_sheet"
     },
-    "G": {
-      "tag": "c:glass_panes"
-    },
-    "E": {
-      "item": "create:electron_tube"
+    "C": {
+      "item": "powergrid:crt"
     }
   },
   "pattern": [
     "###",
-    "#G#",
-    "#E#"
+    "#C#",
+    "###"
   ],
   "result": {
-    "count": 4,
+    "count": 2,
     "id": "computercraft:monitor_advanced"
   }
 }

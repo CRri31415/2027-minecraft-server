@@ -11,17 +11,20 @@
   ],
   "key": {
     "#": {
-      "item": "create:brass_ingot"
+      "item": "create:brass_sheet"
     },
     "C": {
       "item": "computercraft:pocket_computer_normal"
     },
     "R": {
       "item": "powergrid:electrical_gizmo"
+    },
+    "T": {
+      "item": "create:electron_tube"
     }
   },
   "pattern": [
-    "###",
+    "#T#",
     "#C#",
     "#R#"
   ],

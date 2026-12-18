@@ -11,18 +11,24 @@
   ],
   "key": {
     "#": {
-      "item": "create:brass_ingot"
+      "item": "create:brass_sheet"
+    },
+    "B": {
+      "item": "powergrid:battery"
     },
     "C": {
       "item": "computercraft:computer_advanced"
     },
+    "H": {
+      "item": "create:brass_hand"
+    },
     "I": {
-      "tag": "c:chests/wooden"
+      "item": "create:item_vault"
     }
   },
   "pattern": [
-    "###",
-    "#C#",
+    "#B#",
+    "HCH",
     "#I#"
   ],
   "result": {

@@ -8,13 +8,16 @@
     "D": {
       "tag": "c:dyes"
     },
-    "R": {
-      "item": "powergrid:integrated_circuit"
+    "M": {
+      "item": "create:precision_mechanism"
+    },
+    "P": {
+      "item": "powergrid:plotter"
     }
   },
   "pattern": [
-    "###",
-    "#R#",
+    "#P#",
+    "#M#",
     "#D#"
   ],
   "result": {

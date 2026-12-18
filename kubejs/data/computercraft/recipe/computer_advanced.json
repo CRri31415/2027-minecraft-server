@@ -3,19 +3,28 @@
   "category": "redstone",
   "key": {
     "#": {
-      "item": "create:brass_ingot"
+      "item": "create:brass_sheet"
+    },
+    "B": {
+      "item": "create:brass_block"
+    },
+    "F": {
+      "item": "powergrid:electric_fan"
     },
     "G": {
-      "tag": "c:glass_panes"
+      "item": "powergrid:modular_display"
     },
     "R": {
       "item": "powergrid:electrical_gizmo"
+    },
+    "T": {
+      "item": "create:electron_tube"
     }
   },
   "pattern": [
-    "###",
-    "#R#",
-    "#G#"
+    "#B#",
+    "FRF",
+    "TGT"
   ],
   "result": {
     "count": 1,

@@ -5,16 +5,25 @@
     "#": {
       "item": "create:andesite_alloy"
     },
+    "A": {
+      "item": "create:andesite_alloy_block"
+    },
+    "F": {
+      "item": "powergrid:electric_fan"
+    },
     "G": {
-      "tag": "c:glass_panes"
+      "item": "powergrid:modular_display"
     },
     "R": {
       "item": "powergrid:integrated_circuit"
+    },
+    "T": {
+      "item": "create:electron_tube"
     }
   },
   "pattern": [
-    "###",
-    "#R#",
+    "#A#",
+    "FRT",
     "#G#"
   ],
   "result": {
