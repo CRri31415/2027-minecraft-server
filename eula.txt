@@ -1,0 +1,4 @@
+# Generated via Docker
+# Fri Dec 18 01:36:03 PM UTC 2026
+eula=true
+
