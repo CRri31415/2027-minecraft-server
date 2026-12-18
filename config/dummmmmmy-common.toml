@@ -8,7 +8,7 @@
 	#Scaring radius
 	# Default: 12
 	# Range: 0 ~ 100
-	scare_radius = 12
+	scare_radius = 8
 
 [general]
 	#Does dps message update dynamically or will it only appear after each parse?

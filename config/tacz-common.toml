@@ -16,11 +16,11 @@
 	#The default range (block) for gunfire sound to anger neutral mobs
 	# Default: 24
 	# Range: 0 ~ 64
-	DefaultGunSoundNeutralMobAngerDistance = 24
+	DefaultGunSoundNeutralMobAngerDistance = 16
 	#The default range (block) for gunfire sound to attract hostile mobs
 	# Default: 32
 	# Range: 0 ~ 64
-	DefaultGunSoundHostileMobAngerDistance = 32
+	DefaultGunSoundHostileMobAngerDistance = 64
 	#Whether or not the player will consume ammo in creative mode
 	CreativePlayerConsumeAmmo = true
 	#Auto reload all the guns in player inventory, useful for pvp servers
