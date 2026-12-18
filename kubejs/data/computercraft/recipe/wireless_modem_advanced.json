@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": {
+      "item": "create:brass_ingot"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "R": {
+      "item": "powergrid:electrical_gizmo"
+    },
+    "T": {
+      "item": "create:transmitter"
+    }
+  },
+  "pattern": [
+    "#T#",
+    "#R#",
+    "#E#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "computercraft:wireless_modem_advanced"
+  }
+}

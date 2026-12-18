@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": {
+      "item": "create:andesite_alloy"
+    },
+    "A": {
+      "item": "minecraft:golden_apple"
+    },
+    "G": {
+      "tag": "c:glass_panes"
+    },
+    "R": {
+      "item": "powergrid:integrated_circuit"
+    }
+  },
+  "pattern": [
+    "#A#",
+    "#R#",
+    "#G#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "computercraft:pocket_computer_normal"
+  }
+}

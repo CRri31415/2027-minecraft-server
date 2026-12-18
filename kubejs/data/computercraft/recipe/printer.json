@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": {
+      "item": "create:andesite_alloy"
+    },
+    "D": {
+      "tag": "c:dyes"
+    },
+    "R": {
+      "item": "powergrid:integrated_circuit"
+    }
+  },
+  "pattern": [
+    "###",
+    "#R#",
+    "#D#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "computercraft:printer"
+  }
+}

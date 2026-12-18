@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": {
+      "item": "create:andesite_alloy"
+    },
+    "G": {
+      "tag": "c:glass_panes"
+    },
+    "R": {
+      "item": "powergrid:integrated_circuit"
+    }
+  },
+  "pattern": [
+    "###",
+    "#R#",
+    "#G#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "computercraft:computer_normal"
+  }
+}

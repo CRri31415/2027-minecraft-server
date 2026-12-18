@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": {
+      "item": "create:andesite_alloy"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "C": {
+      "item": "powergrid:integrated_circuit"
+    }
+  },
+  "pattern": [
+    "###",
+    "#C#",
+    "#R#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "computercraft:disk_drive"
+  }
+}
