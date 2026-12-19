@@ -1,0 +1,35 @@
+{
+  "type": "computercraft:transform_shaped",
+  "category": "redstone",
+  "function": [
+    {
+      "type": "computercraft:copy_components",
+      "from": {
+        "item": "computercraft:computer_normal"
+      }
+    }
+  ],
+  "key": {
+    "#": {
+      "item": "create:brass_sheet"
+    },
+    "C": {
+      "item": "computercraft:computer_normal"
+    },
+    "F": {
+      "item": "powergrid:electric_fan"
+    },
+    "R": {
+      "item": "powergrid:electrical_gizmo"
+    }
+  },
+  "pattern": [
+    "#F#",
+    "#C#",
+    "#R#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "computercraft:computer_advanced"
+  }
+}

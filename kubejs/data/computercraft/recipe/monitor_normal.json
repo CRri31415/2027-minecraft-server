@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": {
+      "item": "create:andesite_alloy"
+    },
+    "L": {
+      "item": "powergrid:light_bulb"
+    },
+    "M": {
+      "item": "powergrid:modular_display"
+    }
+  },
+  "pattern": [
+    "###",
+    "LML",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "computercraft:monitor_normal"
+  }
+}

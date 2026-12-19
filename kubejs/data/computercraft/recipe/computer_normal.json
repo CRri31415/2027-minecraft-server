@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": {
+      "item": "create:andesite_alloy"
+    },
+    "A": {
+      "item": "create:andesite_alloy_block"
+    },
+    "F": {
+      "item": "powergrid:electric_fan"
+    },
+    "G": {
+      "item": "powergrid:modular_display"
+    },
+    "R": {
+      "item": "powergrid:integrated_circuit"
+    },
+    "T": {
+      "item": "create:electron_tube"
+    }
+  },
+  "pattern": [
+    "#A#",
+    "FRT",
+    "#G#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "computercraft:computer_normal"
+  }
+}

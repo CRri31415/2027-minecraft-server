@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": {
+      "item": "create:andesite_alloy"
+    },
+    "N": {
+      "item": "minecraft:note_block"
+    },
+    "R": {
+      "item": "powergrid:integrated_circuit"
+    }
+  },
+  "pattern": [
+    "###",
+    "#N#",
+    "#R#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "computercraft:speaker"
+  }
+}

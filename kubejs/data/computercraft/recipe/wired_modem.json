@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": {
+      "item": "create:andesite_alloy"
+    },
+    "R": {
+      "item": "powergrid:integrated_circuit"
+    }
+  },
+  "pattern": [
+    "###",
+    "#R#",
+    "###"
+  ],
+  "result": {
+    "count": 4,
+    "id": "computercraft:wired_modem"
+  }
+}

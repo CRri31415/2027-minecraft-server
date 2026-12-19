@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": {
+      "item": "create:andesite_alloy"
+    },
+    "E": {
+      "item": "powergrid:copper_coil"
+    },
+    "R": {
+      "item": "powergrid:integrated_circuit"
+    },
+    "T": {
+      "item": "create:transmitter"
+    }
+  },
+  "pattern": [
+    "#T#",
+    "#R#",
+    "#E#"
+  ],
+  "result": {
+    "count": 2,
+    "id": "computercraft:wireless_modem_normal"
+  }
+}

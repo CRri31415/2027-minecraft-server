@@ -1,0 +1,38 @@
+{
+  "type": "computercraft:transform_shaped",
+  "category": "redstone",
+  "function": [
+    {
+      "type": "computercraft:copy_components",
+      "from": {
+        "item": "computercraft:computer_normal"
+      }
+    }
+  ],
+  "key": {
+    "#": {
+      "item": "create:andesite_alloy"
+    },
+    "B": {
+      "item": "powergrid:battery"
+    },
+    "C": {
+      "item": "computercraft:computer_normal"
+    },
+    "H": {
+      "item": "create:brass_hand"
+    },
+    "I": {
+      "item": "create:item_vault"
+    }
+  },
+  "pattern": [
+    "#B#",
+    "HCH",
+    "#I#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "computercraft:turtle_normal"
+  }
+}

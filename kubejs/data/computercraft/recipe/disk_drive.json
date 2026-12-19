@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": {
+      "tag": "c:plates/iron"
+    },
+    "C": {
+      "item": "powergrid:integrated_circuit"
+    },
+    "M": {
+      "item": "powergrid:magnet"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    }
+  },
+  "pattern": [
+    "###",
+    "PCP",
+    "#M#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "computercraft:disk_drive"
+  }
+}
