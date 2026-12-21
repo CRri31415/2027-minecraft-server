@@ -104,11 +104,11 @@
 	#Whether to spawn husk players when a player dies in a desert biome instead of a zombie player. (Whether the zombie is spawned from infection or zombieGraves being true)
 	huskPlayers = true
 	#Whether zombie players, drowned players and husk players should be immune to fire damage
-	zombiePlayersFireImmune = false
+	zombiePlayersFireImmune = true
 	#Whether zombie players and drowned players burn in sunlight.
 	zombiePlayersBurn = false
 	#Whether zombie players, drowned players and husk players are immune to all damage from non player sources.
-	zombiePlayersOnlyHurtByPlayers = false
+	zombiePlayersOnlyHurtByPlayers = true
 	#Whether zombie players, drowned players and husk players store items dropped by the player that spawned them.
 	zombiePlayersStoreItems = true
 	#Do zombie players despawn in peaceful mode?
