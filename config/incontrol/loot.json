@@ -1,1 +1,97 @@
-[]
+[
+  {
+    "mob": "minecraft:creeper",
+    "remove": "minecraft:gunpowder",
+    "item": "minecraft:flint",
+    "itemcount": "1-2",
+    "random": 0.5
+  },
+  {
+    "mob": "minecraft:creeper",
+    "item": "minecraft:tnt",
+    "itemcount": "1",
+    "random": 0.05
+  },
+  {
+    "hostile": true,
+    "minheight": 0,
+    "maxheight": 40,
+    "player": true,
+    "item": "minecraft:iron_ingot",
+    "itemcount": "1",
+    "random": 0.05
+  },
+  {
+    "hostile": true,
+    "maxheight": 40,
+    "player": true,
+    "item": "minecraft:copper_ingot",
+    "itemcount": "1",
+    "random": 0.1
+  },
+  {
+    "hostile": true,
+    "maxheight": -1,
+    "player": true,
+    "item": "minecraft:iron_ingot",
+    "itemcount": "1-2",
+    "random": 0.07
+  },
+  {
+    "hostile": true,
+    "maxheight": -1,
+    "player": true,
+    "item": "minecraft:gold_ingot",
+    "itemcount": "1",
+    "random": 0.05
+  },
+  {
+    "hostile": true,
+    "maxheight": -1,
+    "player": true,
+    "item": "minecraft:lapis_lazuli",
+    "itemcount": "1-5",
+    "random": 0.04
+  },
+  {
+    "mob": "minecraft:drowned",
+    "item": "minecraft:copper_ingot",
+    "itemcount": "1-2",
+    "random": 0.5
+  },
+  {
+    "mob": "minecraft:drowned",
+    "player": true,
+    "item": "minecraft:tube_coral",
+    "itemcount": "1",
+    "random": 0.03
+  },
+  {
+    "mob": "minecraft:drowned",
+    "player": true,
+    "item": "minecraft:brain_coral",
+    "itemcount": "1",
+    "random": 0.03
+  },
+  {
+    "mob": "minecraft:drowned",
+    "player": true,
+    "item": "minecraft:bubble_coral",
+    "itemcount": "1",
+    "random": 0.03
+  },
+  {
+    "mob": "minecraft:drowned",
+    "player": true,
+    "item": "minecraft:fire_coral",
+    "itemcount": "1",
+    "random": 0.03
+  },
+  {
+    "mob": "minecraft:drowned",
+    "player": true,
+    "item": "minecraft:horn_coral",
+    "itemcount": "1",
+    "random": 0.03
+  }
+]

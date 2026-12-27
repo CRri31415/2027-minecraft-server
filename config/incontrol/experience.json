@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "hostile": true,
+    "dimension": "minecraft:overworld",
+    "maxheight": -1,
+    "multxp": 1.0
+  },
+  {
+    "hostile": true,
+    "dimension": "minecraft:overworld",
+    "minheight": 0,
+    "maxheight": 40,
+    "multxp": 0.7
+  },
+  {
+    "hostile": true,
+    "multxp": 0.4
+  }
+]

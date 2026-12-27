@@ -46,7 +46,7 @@
 	#Amount of days between horde spawns.
 	# Default: 10
 	# Range: > 1
-	hordeSpawnDays = 10
+	hordeSpawnDays = 25
 	#Amount of days a horde event can be randomly delayed by
 	hordeSpawnVariation = 3
 	#Max cap for the number of entities that can exist from the horde at once.
@@ -60,7 +60,7 @@
 	#Set to true to enable the horde spawning on the first day. (Game day 0)
 	spawnFirstDay = false
 	#Set to false to disable the use of beds during a horde event.
-	canSleepDuringHorde = false
+	canSleepDuringHorde = true
 	#Does a scheduled horde for an online player prevent other players sleeping?
 	hordePreventsOtherPlayersSleeping = true
 	#How much should the size of each horde scale down by when multiple players are near each other?
@@ -68,7 +68,7 @@
 	#Do the daylight cycle (and active horde events get paused while there are no players online.).
 	pauseEventServer = true
 	#Are horde events tracked by player play time instead of world time.
-	hordeEventByPlayerTime = true
+	hordeEventByPlayerTime = false
 	#How many ticks after a hordes scheduled time can it start?
 	hordeStartBuffer = 1200
 	#How many attempts should horde events make to avoid spawning mobs in light areas or outside their spawn type.
@@ -86,9 +86,9 @@
 	#Whether later levels of infected should deplete hunger quicker? 
 	infectHunger = true
 	#Base infection resistance of players, corresponds to the percentage to not get infected.
-	playerInfectionResistance = 0.25
+	playerInfectionResistance = 0.6
 	#How long do each of the 4 effect phases last for before the next phase is activated?
-	ticksForEffectStage = 6000
+	ticksForEffectStage = 12000
 	#Do players who die to infection spawn a zombie?
 	infectionSpawnsZombiePlayers = true
 	#Do entities on the infectionEntities list automatically target entities on the infectionConversionList

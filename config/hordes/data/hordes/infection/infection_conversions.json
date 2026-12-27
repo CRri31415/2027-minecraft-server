@@ -54,11 +54,5 @@
 		"converts_to": "minecraft:zombie_villager",
 		"protection": 0.6,
 		"nbt": "{Attributes:[{Name:\"generic.max_health\",Base:32f}], texture:\"hordes:textures/entity/zombie_illusioner.png\", chat_name:\"entity.hordes.ZombieIllusioner.name\", VillagerData:{type:none}}"
-	},
-	{
-		"entity": "minecraft:witch",
-		"converts_to": "minecraft:zombie_villager",
-		"protection": 0.7,
-		"nbt": "{Attributes:[{Name:\"generic.max_health\",Base:26f}], texture:\"hordes:textures/entity/zombie_witch.png\", chat_name:\"entity.hordes.ZombieWitch.name\", VillagerData:{type:none}}"
 	}
 ]

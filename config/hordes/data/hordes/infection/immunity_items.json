@@ -2,5 +2,17 @@
 	{
 		"item": "minecraft:enchanted_golden_apple",
 		"duration": 150
+	},
+	{
+		"item": "create:honeyed_apple",
+		"duration": 60
+	},
+	{
+		"item": "farmersdelight:apple_cider",
+		"duration": 45
+	},
+	{
+		"item": "farmersdelight:melon_juice",
+		"duration": 0
 	}
 ]
