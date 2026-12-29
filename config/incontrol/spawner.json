@@ -9,10 +9,12 @@
     },
     "conditions": {
       "dimension": "minecraft:overworld",
-      "maxlight": 0,
       "mindist": 24,
       "maxdist": 64,
-      "maxthis": 120
+      "maxthis": 120,
+      "and": {
+        "maxlight": 0
+      }
     }
   }
 ]

@@ -1,13 +1,8 @@
 [
   {
     "mob": "minecraft:iron_golem",
-    "when": "onjoin",
-    "spawnreason": "VILLAGE_DEFENSE",
-    "mincount": {
-      "amount": 1,
-      "mob": ["minecraft:zombie", "minecraft:zombie_villager", "minecraft:husk", "minecraft:drowned", "minecraft:pillager", "minecraft:vindicator"],
-      "dist": 12
-    },
+    "when": "finalize",
+    "spawntype": "MOB_SUMMONED",
     "result": "deny"
   },
   {
@@ -29,7 +24,7 @@
     "result": "default"
   },
   {
-    "mob": ["minecraft:zombie", "minecraft:skeleton", "minecraft:drowned"]
+    "mob": ["minecraft:zombie", "minecraft:skeleton", "minecraft:drowned"],
     "when": "onjoin",
     "dimension": "minecraft:overworld",
     "maxheight": -1,
@@ -40,16 +35,16 @@
   },
   {
     "mob": ["minecraft:zombie", "minecraft:skeleton"],
-    "when": "onjoin",
-    "spawnreason": "NATURAL",
+    "when": "finalize",
+    "spawntype": "NATURAL",
     "dimension": "minecraft:overworld",
     "minheight": 150,
     "result": "deny"
   },
   {
     "mob": ["minecraft:creeper"],
-    "when": "onjoin",
-    "spawnreason": "NATURAL",
+    "when": "finalize",
+    "spawntype": "NATURAL",
     "dimension": "minecraft:overworld",
     "minheight": 180,
     "result": "deny"

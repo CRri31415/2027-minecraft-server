@@ -1,6 +1,7 @@
 [
   {
     "mob": "minecraft:creeper",
+    "player": true,
     "remove": "minecraft:gunpowder",
     "item": "minecraft:flint",
     "itemcount": "1-2",
@@ -8,6 +9,7 @@
   },
   {
     "mob": "minecraft:creeper",
+    "player": true,
     "item": "minecraft:tnt",
     "itemcount": "1",
     "random": 0.05
